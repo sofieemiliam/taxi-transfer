@@ -1,0 +1,941 @@
+body {
+    font-family: 'Catamaran', sans-serif;
+    font-size: 1em;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 6fr 2fr 1fr;
+    grid-template-rows: auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto;
+   
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* headern */
+#container1 {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto auto auto;
+    background-color: white;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* Hamburgermenyn */
+.hamburger-menu {
+    display: flex;
+    justify-content: flex-start;
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 10;
+    margin-top: 1%;
+    background-color: #FFF7E4;
+    padding: 2%;
+}
+
+/* Hamburger ikonen */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 45px;
+    height: 35px;
+    cursor: pointer;
+    margin-top: 7%;
+
+}
+/*Hamburger "strecken"*/
+.hamburger span {
+    width: 100%;
+    height: 10%;
+    background-color: black;
+    border-radius: 20%;
+}
+
+/* Menyn är dold som standard */
+.menu {
+    display: none;
+    flex-direction: column;
+    background-color: #FFF2B6;
+    padding: 5%;
+    left: 0;
+    width: 90%;
+    font-size: 1.5em;
+    grid-row: 2;
+   
+}
+.menu a {
+    color: black;
+}
+#search-burger{
+    padding: 4%;
+    margin-top: 4%;
+    font-size: 0.6em;
+ }
+
+.dold {
+display: none;
+  }
+  
+ul {
+    
+    padding-left: 0;
+}
+
+/* Menyn blir synlig när den är aktiv */
+.menu.active {
+    display: flex;
+}
+
+/* Förhindrar att sidan scrollar när menyn är öppen */
+body.menu-open {
+    overflow: hidden;
+}
+
+
+h5 {
+    font-size: 2.3em;
+    margin: 0;
+    padding-left: 1%;
+    margin-right: 3%;
+}
+
+/* Logotyp och Huvudrubrik */
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2;
+    grid-row: 2;
+    
+}
+
+/* Logotyp */
+.logo {
+    max-width: 10%;
+    height: auto;
+    margin-right: 2%;
+    margin-left: 3%;
+}
+
+
+h1 {
+    font-family: "Tilt Warp", sans-serif;
+    font-size: 3.5em;
+    margin: 0;
+    font-weight: 700;
+    text-align: center;
+    color: black;
+}
+
+/* Stil för input-fältet */
+#search {
+    margin: 0;
+    font-size: 1.2em;
+    border: none;
+    max-width: 50%;
+    box-sizing: border-box;
+}
+
+/* Stil för knappen */
+#searchButton {
+    padding: 0;
+    margin: 0;
+    max-width: 5%;
+    border: none;
+    background-color: white;
+    margin-left: 0;
+    cursor: pointer;
+}
+
+#searchButton .icon {
+    max-width: 60%;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: grey;
+    text-decoration: none;
+}
+
+a:visited {
+    color: black;
+    text-decoration: none;
+}
+
+a:active {
+    color: black;
+    text-decoration: none;
+}
+
+
+h2 {
+    grid-column: 1 / -1;
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 0%;
+}
+
+/* Menyn */
+nav {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    font-size: 2em;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 0%;
+    margin-right: 10%;
+    margin-right: 10%;
+   
+}
+
+/* Meny ikoner */
+nav img.icon {
+    max-width: 7%;
+    height: auto;
+}
+
+#container1 nav a {
+    color: black;
+    text-decoration: none;
+}
+
+#container1 nav a:hover {
+    color: grey;
+}
+
+#container1 nav a:visited {
+    color: black;
+}
+
+#container1 nav a:active {
+    color: black;
+}
+
+/* Bilden på index */
+.image1 {
+    grid-column: 1;
+    grid-row: 5;
+    width: 75%;
+    height: auto;
+    padding: 5%;
+    margin-left: 10%;
+    object-fit: cover;
+}
+
+/* info */
+#container2 {
+    grid-column: 1;
+    grid-row: 6;
+    text-align: center;
+    max-width: 69%;
+    padding: 3%;
+    margin-left: 15%;
+    background-color: #FFF2B6;
+    margin-bottom: 5%;
+    border-radius: 15px;
+    border: 2px solid black;
+    font-size: 0.3 em;
+}
+
+/* bokningsformulär */
+#container3 {
+    grid-column: 1;
+    grid-row: 7;
+    text-align: left;
+    padding: 5%;
+    background-color: #FFF2B6;
+    max-width: 65%;
+    margin-left: 15%;
+    border-radius: 15px;
+    margin-top: 5%;
+    border: 2px solid black;
+    font-size: 1.2em;
+}
+
+/* Större och rundade input-boxar med vit bakgrund */
+#container3 input[type="text"],
+#container3 input[type="date"],
+#container3 input[type="time"] {
+max-width: 50%;
+   
+    font-size: 1.2em;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: white;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+/* Större Boka-knapp med vit bakgrund, svart ram och rundade kanter */
+.book-button {
+    background-color: white;
+    color: black;
+    font-size: 1em;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    max-width: 50%;
+    
+}
+
+/* Hover-effekt för knappen */
+.book-button:hover {
+    background-color: black;
+    color: white;
+}
+/* bokade resor informationen*/
+.avboka-button {
+    background-color: white;
+    color: black;
+    font-size: 1em;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    max-width: 50%;
+    
+}
+
+/* Hover-effekt för knappen */
+.avboka-button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* bokade resor informationen*/
+.anpassad-button {
+    background-color: white;
+    color: black;
+    font-size: 1em;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    max-width: 50%;
+    
+}
+
+/* Hover-effekt för knappen */
+.anpassad-button:hover {
+    background-color: black;
+    color: white;
+}
+#confirm {
+    display: none;
+    padding: 2%;
+    margin-top: 2%;
+    border: 2px solid black;
+    background-color: #f0f0f0;
+}
+#cancel {
+    display: none;
+    padding: 2%;
+    margin-top: 2%;
+    border: 2px solid black;
+    background-color: #f0f0f0;
+}
+#anpassad {
+    display: none;
+    padding: 2%;
+    margin-top: 2%;
+    border: 2px solid black;
+    background-color: #f0f0f0;
+}
+
+/* Rubriker och text */
+#container3 h2,
+#container3 h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Paragrafer i container3 */
+#container3 p {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* infosidan---------->*/
+
+/*infoboxarna på infosidan*/
+#box1 {
+    grid-row: 4;
+    margin-top: 7%;
+}
+#box1 h2{
+    grid-row: 4;
+    margin-top: 7%;
+    display: flex;
+    text-align: center;
+    margin-left: 10%;
+}
+
+#box2 {
+    font-size: 2em;
+    text-align: left;
+    grid-row:5;
+    background-color: #C2BBBB;
+    margin-left: 10%;
+    margin-right: 50%;
+    padding-left: 2%;
+    margin-top: 5%;
+}
+#box3 {
+    font-size: 1.2em;
+    text-align: left;
+    margin-left: 10%;
+    margin-right: 40%;
+}
+
+#box3 p {
+    font-size: 2em;
+}
+
+#box3 img.icon {
+    max-width: 4%;
+    height: auto;
+}
+
+#box3 a {
+    color: blue;
+}
+#box4 {
+    font-size: 2em;
+    text-align: left;
+    grid-row:5;
+    background-color: #C2BBBB;
+    margin-left: 10%;
+    margin-right: 50%;
+    padding-left: 2%;
+    margin-top: 5%;
+}
+#box5 {
+    font-size: 1.3em;
+    text-align: left;
+    margin-left: 10%;
+    margin-right: 40%;
+}
+
+#box5 p {
+    font-size: 2em;
+}
+
+#box5 img.icon {
+    max-width: 4%;
+    height: auto;
+}
+
+#box5 a {
+    color: blue;
+}
+
+#box6{
+        font-size: 1.3em;
+        text-align: left;
+        margin-left: 10%;
+        margin-right: 40%;
+    }
+
+/* Stil för hela meddelandeboxen */
+.message-box {
+    max-width: 100%; 
+    margin: 2em auto; 
+    padding: 2%; 
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border: solid 1px black;
+    box-sizing: border-box;
+}
+
+
+
+/* Stil för meddelandena */
+#messages {
+    font-size: 1em; 
+    color: #333;
+    margin-bottom: 1em; 
+}
+
+/* Textområdet för att skriva meddelandet */
+#message-input {
+    width: 100%; 
+    padding: 6%; 
+    font-size: 1em;
+    border-radius: 2%;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+   
+}
+
+/* Stil för Skicka-knappen */
+#send-button {
+    max-width: 40%;
+    background-color: #ffffff;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    border: solid 1px black;
+    margin-top: 3%;
+}
+
+
+#send-button:hover {
+    background-color: #6c6c6c; 
+}
+
+/* bokningssidan*/
+/*infodelen*/
+#square1 {
+    margin-top: 4%;
+    font-size: 2em;
+    text-align: center;
+}
+
+#square2 {
+    font-size: 1.5em;
+    text-align: center;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
+/* skapar en grid-container med två spalter för boxarna*/
+.grid-container2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 2%;
+}
+/*boxarna för boking på sidan*/
+/* Gör varje ruta till en grid-item */
+#square3, #square4, #square5, #square6 {
+    background-color: #FFF2B6;
+    color: black;
+    padding: 2%;
+    text-align: center;
+    font-size: 1.5em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    border: 2px solid black;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#square3:hover,
+#square4:hover,
+#square5:hover,
+#square6:hover {
+    background-color: #F1A7A7;
+}
+
+#square3:active,
+#square4:active,
+#square5:active,
+#square6:active {
+    background-color: #E16767;
+}
+
+
+#booking-info {
+    background-color: #FFF2B6;
+    max-width: 60%;
+    margin-left: 10%;
+    border: 2px solid black;
+    padding: 6%;
+}
+
+#avboka-resa {
+    background-color: #FFF2B6;
+    max-width: 60%;
+    margin-left: 10%;
+    border: 2px solid black;
+    padding: 6%;
+   
+}
+
+
+#boka-anpassad {
+     background-color: #FFF2B6;
+    max-width: 60%;
+    margin-left: 10%;
+    border: 2px solid black;
+    padding: 6%;
+}
+    
+
+
+
+#bokade-resor {
+    background-color: #FFF2B6;
+    max-width: 70%;
+    margin-left: 5%;
+    border: 2px solid black;
+    padding-left: 8%;
+    padding-bottom: 5%;
+    padding-top: 4%;
+}
+
+#content {
+    font-size: 1.5em;
+    margin-top: 2%;
+    margin-left: 6%;
+}
+
+.close {
+
+    margin-top: 30px;
+    padding: 1%;
+    background-color: #E16767;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid rgb(0, 0, 0);
+   
+}
+
+.close:hover {
+    background-color: white;
+}
+
+
+/* bokade resor knapp*/
+.logbooks {
+    margin-top: 3%;
+    padding: 1%;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid black;
+}
+/* bokade resor informationen*/
+#information-box {
+    display: none;
+    padding: 2%;
+    margin-top: 2%;
+    border: 2px solid black;
+    background-color: #f0f0f0;
+    margin-right: 20%;
+}
+
+#tillgang{
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 10%;
+}
+/* Footer */
+#footer {
+    grid-column: 1 / -1;
+    grid-row: 8;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #C2BBBB;
+    padding-top: 2%;
+    margin-top: 7%;
+    padding-left: 10%;
+    
+    padding-bottom: 8%;
+    
+}
+
+/* Textinnehåll till vänster */
+#footer .left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* Varje rad i footer med ikon och text */
+#footer .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Ikoner i footer */
+#footer img.icon {
+    max-width: 4%;
+    height: auto;
+}
+
+/* Socials container */
+#socials {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-left: 20%;
+    margin-top: 3%
+}
+
+/* Textinnehåll i footer */
+#footer p {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* regler för mindre skärmar*/
+@media (max-width: 1200px) {
+    
+
+    .logo {
+        display: none;
+        
+    }
+    
+    .header-content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        grid-column: 2;
+        grid-row: 2;
+        margin-left: -10%;
+    }
+
+    #search-burger{
+       padding: 4%;
+       margin-top: 4%;
+       font-size: 0.6em;
+    }
+   
+   #container1 h2 {
+        grid-row: 3;
+        margin-left: 20%;
+    }
+
+   
+    nav {
+        display: none;
+    }
+
+    
+    #box1 h2 {
+        grid-row: 4;
+        margin-top: 7%;
+        display: flex;
+        margin-left: 10%;
+    }
+}
+
+
+   
+/*Mobilskärm*/
+@media (max-width: 600px) {
+
+    /* Hamburgermenyn */
+.hamburger-menu {
+    display: flex;
+    justify-content: flex-start;
+    grid-column: 1;
+    grid-row: 1;
+    margin-top: 1%;
+    background-color: white;
+    
+}
+
+/* Hamburger ikonen */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 35px;
+    height: 25px;
+    cursor: pointer;
+    margin-top: 7%;
+
+}
+
+
+#search-burger{
+    max-width: 10%;
+    margin: 0%;
+    padding: 2%;
+    font-size: 0.9em;
+}
+    .menu {
+        display: none;
+        flex-direction: row;
+        background-color: #FFF2B6;
+        margin: 1%;
+        padding-left: 8%;
+        padding-top: 8%;
+        max-width: 100%;
+        font-size: 1em;
+        grid-row: 2;
+        grid-column: 2;
+        justify-content: space-between;
+       
+    }
+    h1 {
+        font-size: 2em;
+    }
+    .logo {
+        display: flex;
+        max-width: 15%;
+    }
+   
+   ul {
+    list-style-type: none; /* Tar bort prickarna */
+    padding-left: 0; /* Tar bort eventuell inre indragning */
+}
+h5{display: none;
+}
+    #box1 {
+        grid-row: 4;
+        margin-top: 7%;
+    }
+
+   
+    #box1 h2 {
+        grid-row: 4;
+        margin-top: 7%;
+        display: flex;
+        margin-left: 0%;
+    }
+
+    
+    #box2 {
+        font-size: 2.3em;
+        text-align: left;
+        background-color: #C2BBBB;
+        margin-left: 10%;
+        margin-right: 30%;
+        padding-left: 2%;
+        margin-top: 5%;
+    }
+
+    
+    #box3 {
+        font-size: 1.3em;
+        text-align: left;
+        margin-left: 10%;
+        margin-right: 20%;
+    }
+
+  
+    #box3 p {
+        font-size: 2em;
+    }
+    #container2{
+        margin: 3%;
+        max-width: 100%;
+
+
+    }
+    #container3{
+        max-width: 100%;
+        margin: 3%;
+    }
+    .header-content {
+        margin-top: 5%;
+        grid-row: 1;
+        margin-left: 2%;
+    }
+
+  
+    #container1 h2 {
+        display: none;
+    }
+
+   
+    .image1 {
+        display: none;
+    }
+
+    #square1 {
+        margin-top: 4%;
+        font-size: 1.7em;
+        text-align: center;
+    }
+    
+    #square2 {
+        font-size: 1.1em;
+        text-align: center;
+        margin-left: 2%;
+        margin-right: 2%;
+        margin-top: 3%;
+        margin-bottom: 3%;
+    }
+    
+    .grid-container2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 2%;
+    }
+    
+   #booking-info, #avboka-resa, 
+   #boka-anpassad, #bokade-resor{
+    margin: 2%;
+    max-width: 100%;
+   }
+    
+    #square3, #square4, #square5, #square6 {
+        background-color: #FFF2B6;
+        color: black;
+        padding: 2%;
+        text-align: center;
+        font-size: 1em;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+        border: 2px solid black;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    #box3, #box5{
+        font-size: 0.8em;
+    }
+   #box1, #box2, #box3, #box4, #box5{
+    max-width: 100%;
+    margin: 4%;
+   }
+
+
+    #footer {
+        grid-column: 1 / -1;
+        grid-row: 8;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        background-color: #C2BBBB;
+        padding: 2% 8%;
+        margin-top: 7%;
+        padding-bottom: 15%;
+    }
+
+   
+    #socials {
+        display: none;
+    }
+
+   
+    #footer img.icon {
+        max-width: 5%;
+    }
+}

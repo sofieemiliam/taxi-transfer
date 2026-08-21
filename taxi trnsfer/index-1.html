@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stilmall.css">
+    <title>Taxi transfer</title>
+    <link href='https://fonts.googleapis.com/css?family=Catamaran' rel='stylesheet'>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tilt+Warp&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <section id="container1">
+        <!-- Hamburgermeny -->
+        <div class="hamburger-menu">
+            <h5>MENY</h5>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+           <!-- Menyn -->
+           <ul class="menu" id="menu">
+            <li><a href="index.html">Startsida</a></li>
+            <li><a href="about.html">Boka</a></li>
+            <li><a href="info.html">Om oss</a></li></ul>
+            
+          
+        
+
+
+        <!-- Logotyp och huvudrubrik -->
+        <div class="header-content">
+            <img src="logo.png" alt="logga" class="logo">
+            <a href="index.html">
+                <h1>Taxi transfer Torrevieja</h1>
+            </a>
+        </div>
+
+        
+      
+
+        <!-- Meny -->
+        <nav>
+            <label for="search" class="dold">Sök efter adress:</label>
+              <button id="searchButton" onclick="searchBox()">
+               <img src="sok.svg" alt="Förstoringsglas" class="icon"> 
+              </button>  
+    <input type="text" id="search" name="adress" size="20" maxlength="15" placeholder="Sök">
+
+
+            <a href="about.html">
+
+                <img src="kalander.svg" alt="Hantera resor" class="icon">
+                Hantera resor
+            </a>
+            <a href="info.html">
+               Information 
+            </a>
+        </nav>
+        <!-- resultatet av sökningen -->
+        <div id="search-result"></div>
+    </section>
+    
+    
+    
+    
+        <!-- Bilden -->
+        <img src="bild1.jpg" alt="En bild på en väg genom en skog" class="image1">
+
+        <!-- Infon -->
+        <section id="container2">
+            <h3>Välkommen till Taxi transfer Torrevieja</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                 Mauris id felis auctor, dignissim dolor at, gravida neque. 
+                 Donec egestas venenatis risus, sed rutrum tellus euismod at.
+                  Morbi elit massa, posuere a felis eget, interdum tempor leo. 
+                  Donec mattis diam at nisi eleifend auctor. Aenean faucibus
+                   justo vitae arcu elementum dictum. Phasellus elementum orci at 
+                   velit euismod finibus. Pellentesque at mi sodales, auctor risus 
+                   sit amet, efficitur massa. Vivamus hendrerit et arcu in pretium.
+                    Donec in dignissim ante.</p>
+        </section>
+
+        <!-- Bokningsformulär -->
+        <section id="container3">
+            
+<h2>Boka Resa</h2>
+            <h3>Från</h3>
+            <p> Gatunamn: 
+                <input type="text" name="adress" size="30" maxlength="30">
+            </p>
+            <p> Gatunummer: 
+                <input type="text" name="Förnamn Efternamn" size="4" maxlength="4">
+            </p>
+
+           
+
+            <h3>Till</h3>
+            <p> Gatunamn: 
+                <input type="text" name="adress" size="30" maxlength="30">
+            </p>
+            <p> Gatunummer: 
+                <input type="text" name="Förnamn Efternamn" size="4" maxlength="4">
+            </p>
+
+          
+
+            <h3>När vill du resa?</h3>
+            <div id="date-picker-container">
+                <label for="date-picker">Datum:</label>
+                <input type="date" id="date-picker">
+            </div>
+            <div class="output" id="output"></div>
+
+            <h3>Tid</h3>
+            <div id="time-picker-container">
+                <label for="time-picker">Tid:</label>
+                <input type="time" id="time-picker">
+            </div>
+            
+    
+
+            <button class="book-button">Boka</button>
+
+        </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="left-content">
+            <h3>Taxi transfer Torrevieja - kontaktvägar</h3>
+
+            <div class="contact-item">
+                <img src="telefon.svg" alt="telefon" class="icon">
+                <p>Telefon reseinfo: 054-56 32 32</p>
+            </div>
+
+            <div class="contact-item">
+                <img src="brev.svg" alt="brev" class="icon">
+                <p>E-post: Boka@Taxitransfertorrevieja.se</p>
+            </div>
+        </div>
+
+        <div id="socials">
+
+            <a href="tillganglighetsredogorelse.html">Tillgänglighetsredogörelse</a>
+            <p>Taxi transfer Torrevieja.se</p>
+           
+
+            <div class="contact-item">
+                <img src="facebook.svg" alt="facebook_logga" class="icon">
+                <img src="instagram.svg" alt="instagram_logga" class="icon">
+
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
